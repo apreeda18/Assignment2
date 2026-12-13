@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <!-- adding css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+
+        <section class="left">
+            <header>
+                <h1>My Personal Portfolio</h1>
+                <p>Computer Engineering Student and an Aspiring Web Developer.</p>
+                <nav>
+                    <a href="#">About</a>
+                    <a href="#">Education</a>
+                    <a href="#">Interests and Goals</a>
+                    <a href="#">Contact</a>
+                </nav>
+            </header>
+
+            <!-- ABOUT ME SECTION -->
+            <section id="about">
+                <h2>About Me</h2>
+                <!-- adding profile picture -->
+                <img src="apreeda.jpeg" alt="Apreeda Dhakal" class="profile">
+                <p>
+                    I am a passionate and creative student who enjoys learning new technologies and exploring the world of computers. I am currently learning web development and improving my programming skills.I enjoy listening to music,travelling photography and challenging myself to learn something different.
+                </p>
+                <p>
+                    Visit <a href="https://www.w3schools.com/">W3Schools</a>,
+                    my favourite place to web development.
+                </p>
+            </section>
+
+            <!-- EDUCATION SECTION -->
+            <section id="education">
+                <h2>Education</h2>
+                <table>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                    <tr>
+                        <td>Bachelor (running)</td>
+                        <td>Advance College of Engineering</td>
+                        <td>2024 - present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Valmiki College</td>
+                        <td>2022 - 2024</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Valmiki Shiksha Sadan</td>
+                        <td>2022</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- INTERESTS AND GOALS SECTION -->
+            <section id="interests">
+                <h2>My Interests and Goals</h2>
+
+                <div class="columns">
+                    <div class="column">
+                        <h3>My hobbies</h3>
+                        <ul>
+                            <li>Listening to music and Singing</li>
+                            <li>Dancing</li>
+                            <li>Travelling</li>
+                            <li>Art and Crafts</li>
+                        </ul>
+                    </div>
+
+                    <div class="column">
+                        <h3>My goal this semester</h3>
+                        <ol>
+                            <li>Improve my programming and problem solving skills.</li>
+                            <li>Learn HTML,CSS and JavaScript.</li>
+                            <li>Develop a responsive personal portfolio website.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+
+        <section class="right">
+
+            <!-- CONTACT FORM -->
+            <section id="contact">
+                <h2>Contact Me</h2>
+
+                <form method="post">
+
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone (10 digits):</label>
+                    <input type="tel" id="phone" name="phone" maxlength="10" pattern="[0-9]{10}">
+
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <!-- GENDER RADIO BUTTONS -->
+
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender" value="Other">
+                        <label for="other">Other</label>
+                    </fieldset>
+
+                    <br>
+
+                    <label for="program">Program:</label>
+                    <select id="program" name="program">
+                        <option value="">-- Select --</option>
+                        <option value="Computer Engineering">Computer Engineering</option>
+                        <option value="Civil Engineering">Civil Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                    </select>
+
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Interests</legend>
+
+                        <input type="checkbox" id="web" name="interest" value="Web development">
+                        <label for="web">Web development</label>
+
+                        <input type="checkbox" id="ai" name="interest" value="AI">
+                        <label for="ai">AI</label>
+
+                        <input type="checkbox" id="networks" name="interest" value="Networks">
+                        <label for="networks">Networks</label>
+                    </fieldset>
+
+                    <br>
+
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea id="message" name="message" rows="4"></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Send</button>
+
+                </form>
+            </section>
+
+            <!-- FOOTER SECTION -->
+            <footer>
+                <p>
+                    &copy; 2026 Apreeda Dhakal |
+                    <a href="#">Back to top</a>
+                </p>
+            </footer>
+
+        </section>
+
+    </main>
+</body>
+</html>
